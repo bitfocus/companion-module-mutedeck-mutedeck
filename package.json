@@ -23,7 +23,7 @@
 	"dependencies": {
 		"@companion-module/base": "~2.0.4",
 		"@mutedeck/plugin-client": "^1.0.2",
-		"ws": "^8.18.2"
+		"ws": "^8.23.0"
 	},
 	"devDependencies": {
 		"@companion-module/tools": "^3.1.0",
